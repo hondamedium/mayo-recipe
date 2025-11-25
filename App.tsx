@@ -78,7 +78,7 @@ const App: React.FC = () => {
               </div>
               <div className="space-y-2">
                 <h3 className="text-xl font-bold text-slate-800">冷蔵庫を分析中...</h3>
-                <p className="text-slate-500 max-w-xs mx-auto">Gemini 3 Proが食材を特定し、マヨネーズを使ったレシピを考案中です。</p>
+                <p className="text-slate-500 max-w-xs mx-auto">AIが食材を特定し、マヨネーズを使ったレシピを考案中です。</p>
               </div>
               {image && (
                 <div className="w-32 h-32 rounded-xl overflow-hidden shadow-lg border-2 border-white mx-auto mt-8 rotate-3">
