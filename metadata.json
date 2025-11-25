@@ -1,0 +1,7 @@
+{
+  "name": "マヨレシ",
+  "description": "冷蔵庫の写真からマヨネーズを使った絶品レシピを提案するAIアプリ",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
